@@ -15,6 +15,18 @@ Este é um projeto simples de Jogo da Velha (Tic-Tac-Toe) desenvolvido com HTML,
 - CSS3: estilização e layout
 - JavaScript: lógica do jogo e interatividade
 
+
+
+## 📦 Como Executar
+
+1. Clone o repositório:
+   ```bash
+   git@github.com:giosobral/jogo-da-velha.git
+2. Abra o Arquivo index.html
+3. Divirta-se!   
+
+
+
 ## 📸 Prévia
 
 ![Preview do Jogo](preview/image.png) 
