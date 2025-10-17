@@ -17,7 +17,7 @@ Este é um projeto simples de Jogo da Velha (Tic-Tac-Toe) desenvolvido com HTML,
 
 ## 📸 Prévia
 
-![Preview do Jogo](preview/image.jpg) 
+![Preview do Jogo](preview/image.png) 
 
 
 
